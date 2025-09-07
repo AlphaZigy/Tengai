@@ -1,0 +1,83 @@
+/* Additional CSS for Shopping Assistant - loaded from static files */
+
+/* Responsive improvements */
+@media (max-width: 480px) {
+    .chat-header {
+        padding: 15px;
+        font-size: 1.4em;
+    }
+    
+    .chat-input-container {
+        padding: 15px;
+    }
+    
+    .quick-actions {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .quick-action {
+        padding: 15px;
+    }
+}
+
+/* Loading animations */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Button hover effects */
+.btn:active {
+    transform: translateY(0) scale(0.95);
+}
+
+/* Scrollbar styling */
+.chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Focus states for accessibility */
+.chat-input:focus,
+.btn:focus,
+.suggestion:focus {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    .chat-input-container,
+    .send-button,
+    .suggestions {
+        display: none !important;
+    }
+    
+    .chat-container {
+        height: auto !important;
+        box-shadow: none !important;
+    }
+}
